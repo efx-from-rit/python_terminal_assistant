@@ -26,7 +26,7 @@ def get_range():
 def random_menu():
     while True:
         print("========== RANDOM NUMBER GENERATOR ==========")
-        print("1. Generate Random Number")
+        print("1. Generate random number")
         print("2. Exit")
         print("=============================================")
         choice = input("Enter your choice: ")
@@ -36,7 +36,7 @@ def random_menu():
             minimum = num_range[0]
             maximum = num_range[1]
             result = generate_number(minimum, maximum)
-            print("Random Number:", result, "\n")
+            print("Random number:", result, "\n")
         elif choice == "2":
             print("Returning to main menu...\n")
             break
