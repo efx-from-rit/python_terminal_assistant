@@ -66,4 +66,5 @@ def text_analyzer():
         else:
             print(ERROR_MESSAGE_MAIN)
 
-text_analyzer()
+if __name__ == "__main__":
+    text_analyzer()
