@@ -26,7 +26,7 @@ def welcome_message():
         # Welcome Message:
         print("Hello, I am your python assistant! What would you like to do?")
 
-        print(option1, "\n", option2, "\n", option3, "\n", option4, "\n", option5, "\n", option6, "\n", option7, "\n")
+        print("\n", option1, "\n", option2, "\n", option3, "\n", option4, "\n", option5, "\n", option6, "\n", option7, "\n")
 
         user_choice = input("Enter your choice here (by number): ")
 
