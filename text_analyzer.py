@@ -26,11 +26,11 @@ def count_sentences(sentence):
 
 def text_analyzer_menu():
     print('===== TEXT ANALYZER =====')
-    print('1. Count Words')
+    print('1. Count words')
     print('2. Count characters')
-    print('3. Count Vowels')
-    print('4. Count Sentences')
-    print('5. Complete Text Analysis')
+    print('3. Count vowels')
+    print('4. Count sentences')
+    print('5. Complete text analysis')
     print('6. Return to main menu')
 
 def text_analyzer():
@@ -64,7 +64,7 @@ def text_analyzer():
             print("Returning to main menu...", "\n")
             break
         else:
-            print(ERROR_MESSAGE_MAIN)
+            print(ERROR_MESSAGE_MAIN, "\n")
 
 if __name__ == "__main__":
     text_analyzer()
