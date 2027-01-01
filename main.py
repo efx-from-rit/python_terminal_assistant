@@ -3,6 +3,7 @@ import sys
 import calculator
 import random_generator
 import unit_converter
+import text_analyzer
 
 def welcome_message():
     # method variables:
@@ -34,7 +35,7 @@ def welcome_message():
         elif user_choice == "2":
             random_generator.random_menu()
         elif user_choice == "3":
-            print(not_available)
+            text_analyzer.text_analyzer()
         elif user_choice == "4":
             print(not_available)
         elif user_choice == "5":
