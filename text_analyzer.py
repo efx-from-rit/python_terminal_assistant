@@ -44,7 +44,7 @@ def text_analyzer():
         elif choice == '2':
             text = input("Enter your text: ")
             result = count_characters(text)
-            print("Character count:", result)
+            print("Character count:", result, "\n")
         elif choice == '3':
             text = input("Enter your text: ")
             result = count_vowels(text)
@@ -61,7 +61,7 @@ def text_analyzer():
             sentence_count = count_sentences(text)
             print("Word count:", word_count, "\nCharacter count:", character_count, "\nVowel count:", vowel_count, "\nSentence count:", sentence_count, "\n")
         elif choice == '6':
-            print("Returning to main menu...")
+            print("Returning to main menu...", "\n")
             break
         else:
             print(ERROR_MESSAGE_MAIN)
