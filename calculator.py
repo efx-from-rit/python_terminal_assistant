@@ -79,7 +79,7 @@ def calc_menu():
             result = division(numbers)
             print("Quotient:", result, "\n")
         elif choice == "5":
-            print("Exiting calculator...")
+            print("Exiting calculator...", "\n")
             break
         else:
             print("Invalid menu selection. Please try again.\n")
