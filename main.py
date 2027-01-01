@@ -47,7 +47,7 @@ def welcome_message():
             if answer == "y" or answer == "Y" or answer == "yes" or answer == "YES":
                 sys.exit() # exits the program
         else:
-            print("Not one of the presented options") # good for if the user misclicks or mistypes something
+            print("Not one of the presented options", "\n") # good for if the user misclicks or mistypes something
 
 def main():
     welcome_message()

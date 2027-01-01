@@ -2,7 +2,7 @@
 def get_numbers():
     numbers = []
     while True:
-        value = input("Enter a number: ").strip()
+        value = input("Enter a number (press 'e' to stop entering numerical values): ").strip()
         if value.lower() == 'e':
             break
         try:
